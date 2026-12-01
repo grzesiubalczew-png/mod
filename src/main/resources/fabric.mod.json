@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "holdrightclick",
+  "version": "${version}",
+  "name": "Hold Right Click",
+  "description": "Klawisz przelacza trzymanie prawego przycisku myszy.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.holdclick.HoldRightClickClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
